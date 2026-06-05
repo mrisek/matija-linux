@@ -4,3 +4,12 @@
 build/
 release/
 docs/health-check-*.txt
+
+# Build output
+iso-live-build/chroot/
+iso-live-build/binary/
+iso-live-build/cache/
+iso-live-build/.build/
+iso-live-build/*.iso
+iso-live-build/SHA256SUMS
+*.iso
