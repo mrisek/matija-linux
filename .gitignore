@@ -1,0 +1,6 @@
+*.iso
+*.img
+*.log
+build/
+release/
+docs/health-check-*.txt

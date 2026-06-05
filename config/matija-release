@@ -1,0 +1,6 @@
+NAME="Matija Linux"
+VERSION="0.1-dev"
+BASE="Ubuntu/Lubuntu 26.04 LTS"
+DESKTOP="LXQt"
+TARGET="Old and mid-range laptops"
+MAINTAINER="Matija Risek"
