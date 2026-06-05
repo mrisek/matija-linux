@@ -13,3 +13,7 @@ iso-live-build/.build/
 iso-live-build/*.iso
 iso-live-build/SHA256SUMS
 *.iso
+
+# Local live-build work folders
+iso-live-build/
+backup-live-config/
